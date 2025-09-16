@@ -23,3 +23,19 @@ An AI-powered job search automation platform that uses **BERT/NLP** to match job
 - **Web Scraping**: Selenium, BeautifulSoup4
 - **Data Processing**: Pandas, NumPy, Scikit-learn
 - **Deployment**: Docker, AWS
+
+### ✨ Installation
+```bash
+# Clone repository
+git clone https://github.com/YOUR_USERNAME/JobHuntAI.git
+cd JobHuntAI
+
+# Create virtual environment
+python -m venv venv
+source venv/bin/activate  # On Windows: venv\Scripts\activate
+
+# Install dependencies
+pip install -r requirements.txt
+
+# Download NLP models
+python -m spacy download en_core_web_lg
