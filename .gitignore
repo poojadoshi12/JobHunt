@@ -1,0 +1,80 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg
+*.egg-info/
+dist/
+build/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.manifest
+*.spec
+
+# Virtual Environment
+venv/
+env/
+ENV/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+job_hunt.db
+
+# Logs
+*.log
+logs/
+
+# Environment variables
+.env
+.env.local
+
+# Data files (but keep directory structure)
+data/resumes/*.txt
+data/resumes/*.pdf
+data/applications/*.txt
+data/applications/*.json
+data/job_descriptions/*.json
+data/job_descriptions/*.csv
+output/*
+
+# Keep directories but ignore contents
+!data/resumes/.gitkeep
+!data/applications/.gitkeep
+!data/job_descriptions/.gitkeep
+!output/.gitkeep
+
+# Config (keep example but ignore actual)
+config/profile.json
+
+# Jupyter Notebooks
+.ipynb_checkpoints/
+*.ipynb
+
+# pytest
+.pytest_cache/
+.coverage
+htmlcov/
+
+# mypy
+.mypy_cache/
+.dmypy.json
+dmypy.json
