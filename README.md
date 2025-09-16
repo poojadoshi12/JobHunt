@@ -15,12 +15,6 @@ An AI-powered job search automation platform that uses **BERT/NLP** to match job
 - **Company Research**: Automated research on company tech stack and culture
 - **Analytics Dashboard**: Real-time insights on application performance
 
-## 📊 Results & Impact
-
-- **40% Higher ATS Match Rate**: Through intelligent keyword optimization
-- **75% Time Reduction**: From 2 hours to 30 minutes per application
-- **3x Response Rate**: Compared to generic applications
-
 ## 🛠️ Tech Stack
 
 - **NLP/ML**: BERT (Transformers), spaCy, Sentence-Transformers
