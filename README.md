@@ -39,3 +39,21 @@ pip install -r requirements.txt
 
 # Download NLP models
 python -m spacy download en_core_web_lg
+```
+
+###  Usage
+Update the sample_profile.json with your details and rename to profile.json
+```bash
+# Run full pipeline
+python main.py --full
+
+# Analyze specific job
+python main.py --analyze "https://linkedin.com/jobs/..."
+
+# Check application dashboard
+python main.py --dashboard
+
+# Interactive mode
+python main.py
+
+```
