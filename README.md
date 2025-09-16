@@ -4,7 +4,7 @@
 [![License](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 [![LinkedIn](https://img.shields.io/badge/Connect-LinkedIn-blue)](www.linkedin.com/in/pooja-doshi-793604161)
 
-An AI-powered job search automation platform that uses **BERT/NLP** to match jobs, customize resumes, and track applications - achieving **40% higher ATS match scores** and reducing application time by **75%**.
+An AI-powered job search automation platform that uses **BERT/NLP** to match jobs, customize resumes, and track applications - reducing application time by **75%**.
 
 ## 🎯 Key Features
 
